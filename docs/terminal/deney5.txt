@@ -1,0 +1,121 @@
+Dosya=config/deney5.cfg | Süre=60 sn | Çalışan=12 | Kayıt=ilk 100 olay
+[     1.127 ms] C1 bekliyor: A boş
+[     1.145 ms] C4 bekliyor: B boş
+[     1.204 ms] C5 bekliyor: B boş
+[     1.269 ms] C3 bekliyor: B boş
+[     1.287 ms] C7 bekliyor: B boş
+[     1.319 ms] C6 bekliyor: B boş
+[     1.338 ms] C8 bekliyor: B boş
+[     1.361 ms] C9 bekliyor: A boş
+[     1.440 ms] C10 bekliyor: A boş
+[     1.525 ms] C2 bekliyor: A boş
+[   102.269 ms] P2 monitör kilidini aldı (A)
+[   102.283 ms] P2 A üretti: 1 | doluluk 1/5
+[   102.286 ms] P2 monitör kilidini bırakıyor
+[   102.492 ms] C9 monitör kilidini aldı (A)
+[   102.497 ms] C9 A tüketti: 1 | doluluk 0/5
+[   102.499 ms] C9 monitör kilidini bırakıyor
+[   102.598 ms] P1 monitör kilidini aldı (A)
+[   102.601 ms] P1 A üretti: 2 | doluluk 1/5
+[   102.603 ms] P1 monitör kilidini bırakıyor
+[   102.740 ms] C2 monitör kilidini aldı (A)
+[   102.753 ms] C2 A tüketti: 2 | doluluk 0/5
+[   102.757 ms] C2 monitör kilidini bırakıyor
+[   112.714 ms] C9 bekliyor: A boş
+[   113.599 ms] C2 monitör kilidini aldı (B)
+[   113.615 ms] C2 B üretti: 2 | doluluk 1/5
+[   113.621 ms] C2 monitör kilidini bırakıyor
+[   113.681 ms] C2 bekliyor: A boş
+[   113.712 ms] C7 monitör kilidini aldı (B)
+[   113.715 ms] C7 B tüketti: 2 | doluluk 0/5
+[   113.718 ms] C7 monitör kilidini bırakıyor
+[   124.020 ms] C7 monitör kilidini aldı (A)
+[   124.038 ms] C7 A üretti: 2 | doluluk 1/5
+[   124.042 ms] C7 monitör kilidini bırakıyor
+[   124.094 ms] C7 bekliyor: B boş
+[   124.161 ms] C1 monitör kilidini aldı (A)
+[   124.164 ms] C1 A tüketti: 2 | doluluk 0/5
+[   124.166 ms] C1 monitör kilidini bırakıyor
+[   135.018 ms] C1 monitör kilidini aldı (B)
+[   135.043 ms] C1 B üretti: 2 | doluluk 1/5
+[   135.048 ms] C1 monitör kilidini bırakıyor
+[   135.082 ms] C1 bekliyor: A boş
+[   135.099 ms] C7 monitör kilidini aldı (B)
+[   135.102 ms] C7 B tüketti: 2 | doluluk 0/5
+[   135.104 ms] C7 monitör kilidini bırakıyor
+[   145.730 ms] C7 monitör kilidini aldı (A)
+[   145.740 ms] C7 A üretti: 2 | doluluk 1/5
+[   145.742 ms] C7 monitör kilidini bırakıyor
+[   145.764 ms] C7 bekliyor: B boş
+[   145.776 ms] C1 monitör kilidini aldı (A)
+[   145.777 ms] C1 A tüketti: 2 | doluluk 0/5
+[   145.778 ms] C1 monitör kilidini bırakıyor
+[   155.969 ms] C1 monitör kilidini aldı (B)
+[   155.978 ms] C1 B üretti: 2 | doluluk 1/5
+[   155.980 ms] C1 monitör kilidini bırakıyor
+[   156.000 ms] C1 bekliyor: A boş
+[   156.012 ms] C8 monitör kilidini aldı (B)
+[   156.013 ms] C8 B tüketti: 2 | doluluk 0/5
+[   156.014 ms] C8 monitör kilidini bırakıyor
+[   166.476 ms] C8 monitör kilidini aldı (A)
+[   166.488 ms] C8 A üretti: 2 | doluluk 1/5
+[   166.491 ms] C8 monitör kilidini bırakıyor
+[   166.526 ms] C8 bekliyor: B boş
+[   166.555 ms] C1 monitör kilidini aldı (A)
+[   166.557 ms] C1 A tüketti: 2 | doluluk 0/5
+[   166.559 ms] C1 monitör kilidini bırakıyor
+[   177.094 ms] C1 monitör kilidini aldı (B)
+[   177.106 ms] C1 B üretti: 2 | doluluk 1/5
+[   177.109 ms] C1 monitör kilidini bırakıyor
+[   177.147 ms] C1 bekliyor: A boş
+[   177.167 ms] C7 monitör kilidini aldı (B)
+[   177.169 ms] C7 B tüketti: 2 | doluluk 0/5
+[   177.170 ms] C7 monitör kilidini bırakıyor
+[   187.917 ms] C7 monitör kilidini aldı (A)
+[   187.937 ms] C7 A üretti: 2 | doluluk 1/5
+[   187.943 ms] C7 monitör kilidini bırakıyor
+[   187.988 ms] C7 bekliyor: B boş
+[   188.011 ms] C1 monitör kilidini aldı (A)
+[   188.014 ms] C1 A tüketti: 2 | doluluk 0/5
+[   188.017 ms] C1 monitör kilidini bırakıyor
+[   198.286 ms] C1 monitör kilidini aldı (B)
+[   198.297 ms] C1 B üretti: 2 | doluluk 1/5
+[   198.300 ms] C1 monitör kilidini bırakıyor
+[   198.331 ms] C1 bekliyor: A boş
+[   198.355 ms] C6 monitör kilidini aldı (B)
+[   198.356 ms] C6 B tüketti: 2 | doluluk 0/5
+[   198.358 ms] C6 monitör kilidini bırakıyor
+[   203.003 ms] P1 monitör kilidini aldı (A)
+[   203.125 ms] P1 A üretti: 3 | doluluk 1/5
+[   203.128 ms] P1 monitör kilidini bırakıyor
+[   203.207 ms] C2 monitör kilidini aldı (A)
+[   203.210 ms] C2 A tüketti: 3 | doluluk 0/5
+[   203.212 ms] C2 monitör kilidini bırakıyor
+[   203.383 ms] P2 monitör kilidini aldı (A)
+[   203.391 ms] P2 A üretti: 4 | doluluk 1/5
+[   203.394 ms] P2 monitör kilidini bırakıyor
+[   203.475 ms] C9 monitör kilidini aldı (A)
+[   203.477 ms] C9 A tüketti: 4 | doluluk 0/5
+[   203.478 ms] C9 monitör kilidini bırakıyor
+[   209.351 ms] C6 monitör kilidini aldı (A)
+[   209.359 ms] C6 A üretti: 2 | doluluk 1/5
+[ 60000.567 ms] Ölçüm sonu. Çalışanlar uyandırılıyor.
+
+Kimlik    Yazma    Okuma    Biten   Bekleme   Bloke(ms)   Ort.(ms)   Çekişme
+P1          594        0        0         0       0.000      0.000         0
+P2          594        0        0         0       0.000      0.000         0
+C1          805      805      805       805   51237.752     63.649       805
+C2          938      938      938       939   49798.777     53.034       939
+C3          278      278      278       279   56973.377    204.206       279
+C4          230      230      230       231   57497.607    248.907       231
+C5          228      228      228       229   57514.372    251.154       229
+C6          382      382      382       383   55846.301    145.813       383
+C7          340      340      340       341   56290.786    165.076       341
+C8          285      285      285       286   56897.329    198.942       286
+C9            0      618      618       619   53308.135     86.120       619
+C10           0      570      570       571   53817.769     94.252       571
+A: yazma=2931 okuma=2931 kalan=0 tepe=2 kapasite=5
+B: yazma=1743 okuma=1743 kalan=0 tepe=2 kapasite=5
+Üretilen=1188 Tamamlanan=1188 İşlemde=0 Kuyrukta=0 Denge=OK
+Verim=19.800 iş/sn | Okuma=77.900 öğe/sn | Bekleme=4683 | Ortalama=117.271 ms | ToplamBloke=549182.205 ms
+Kilitlenme=0 | Sıklık=0.000 olay/dk | ÇevrimsizTıkanma=0
